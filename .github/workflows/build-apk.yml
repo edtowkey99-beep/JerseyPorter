@@ -15,6 +15,7 @@ jobs:
       - name: Build
         run: |
           unzip -o JerseyPorter-project.zip -d project
+          unzip -o JerseyPorter-away-bases.zip -d project
           cd project && gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
